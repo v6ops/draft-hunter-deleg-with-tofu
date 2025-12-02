@@ -1,8 +1,8 @@
-# draft-hunter-deleg-with-tofu
+# draft-hunter-deleg-dns-delgation-with-tofu
 
 This is the working area for the IETF [DNS Delegtion Working Group](https://datatracker.ietf.org/wg/deleg/documents/) Internet-Draft, "DNS Delegation with TOFU".
 
-* [Editor's Copy](https://github.com/v6ops/draft-hunter-deleg-with-tofu)
+* [Editor's Copy](https://github.com/v6ops/draft-hunter-deleg-dns-delegation-with-tofu)
 
 ## Building the Draft
 
@@ -20,4 +20,4 @@ This requires that you have the necessary software installed.  See
 ## Contributing
 
 See the
-[guidelines for contributions](https://github.com/v6ops/dd-with-tofu/blob/main/CONTRIBUTING.md).
+[guidelines for contributions](ihttps://github.com/v6ops/draft-hunter-deleg-dns-delegation-with-tofu/blob/main/CONTRIBUTING.md).
